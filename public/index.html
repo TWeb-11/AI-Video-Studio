@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d18"><meta name="description" content="AI Video Studio – KI-Videos aus Text und Bildern erstellen.">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/styles.css"><title>AI Video Studio</title>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar"><div class="brand"><b>✦ AI VIDEO STUDIO</b></div><p class="muted">WORKSPACE</p><button class="nav active" data-tab="create">✧ Video erstellen</button><button class="nav" data-tab="library">▧ Meine Videos</button><div class="status" id="connection">Verbindung wird geprüft …</div></aside>
+<main><header><span class="mobile">✦ AI VIDEO STUDIO</span><span class="pill">BETA</span></header>
+<section id="createView"><div class="hero"><small>YOUR CREATIVE AI WORKSPACE</small><h1>Deine Idee.<br><em>Dein Video.</em></h1><p>Beschreibe deine Vision und verwandle sie in einen Clip.</p></div>
+<div class="workspace"><section class="panel"><small>GENERATOR</small><h2>Neues Video</h2>
+<div class="switch"><button class="mode active" data-mode="text">Text zu Video</button><button class="mode" data-mode="image">Bild zu Video</button></div>
+<label for="prompt">BESCHREIBE DEINE IDEE</label><textarea id="prompt" maxlength="1000" placeholder="Ein futuristischer Zug fährt durch eine leuchtende Stadt bei Nacht …"></textarea><div class="hint"><span>Je genauer, desto besser.</span><span id="count">0 / 1000</span></div>
+<div id="imageField" hidden><label for="imageUrl">ÖFFENTLICHE HTTPS-BILDADRESSE</label><input id="imageUrl" type="url" placeholder="https://example.com/bild.jpg"></div>
+<div class="settings"><div><label for="format">FORMAT</label><select id="format"><option value="1280:720">16:9 · Querformat</option><option value="720:1280">9:16 · Hochformat</option><option value="1024:1024">1:1 · Quadrat</option></select></div><div><label for="duration">LÄNGE</label><select id="duration"><option value="5">5 Sekunden</option><option value="10">10 Sekunden</option></select></div></div>
+<button class="generate" id="generate">✦ Video generieren →</button><p class="disclaimer">Generierungen können kostenpflichtige API-Credits verbrauchen.</p><div class="progress" id="progress" hidden><div class="spinner"></div><div><b id="progressTitle">Video wird erstellt …</b><span id="progressText">Bitte warten.</span></div></div><div class="error" id="error" hidden></div></section>
+<section class="panel"><small>PREVIEW</small><h2>Dein Ergebnis</h2><div class="preview" id="previewStage"><div class="orb"></div><b>Dein nächstes Video</b><span>Deine Vorschau erscheint hier.</span></div><div id="resultActions" hidden><a class="download" id="download" download="ai-video.mp4">↓ Video herunterladen</a></div><div class="features"><span>✧ KI-Generierung</span><span>▣ Hoch- & Querformat</span><span>↓ Export</span></div></section></div></section>
+<section id="libraryView" hidden><div class="hero"><h1>Meine <em>Videos.</em></h1><p>Erstellte Videos in dieser Sitzung.</p></div><div class="panel" id="library">Noch keine Videos erstellt.</div></section>
+<footer>AI VIDEO STUDIO <span>CREATIVE TOOLS · 2026</span></footer></main></div>
+<script src="/app.js"></script>
+</body></html>
